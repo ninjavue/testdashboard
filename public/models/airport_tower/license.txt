@@ -1,0 +1,11 @@
+Model Information:
+* title:	Traffic Tower Amsterdam Airport - Schipholtoren
+* source:	https://sketchfab.com/3d-models/traffic-tower-amsterdam-airport-schipholtoren-acb8c94764114470a25a602c30752e8d
+* author:	ReinOnlein (https://sketchfab.com/reinonlein)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Traffic Tower Amsterdam Airport - Schipholtoren" (https://sketchfab.com/3d-models/traffic-tower-amsterdam-airport-schipholtoren-acb8c94764114470a25a602c30752e8d) by ReinOnlein (https://sketchfab.com/reinonlein) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

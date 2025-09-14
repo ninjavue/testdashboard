@@ -1,0 +1,11 @@
+Model Information:
+* title:	Square Road (Tree Animation)
+* source:	https://sketchfab.com/3d-models/square-road-tree-animation-3339a26ccad54cf2b23f75b7eeb9afa5
+* author:	RonK.studio (https://sketchfab.com/RonK.studio)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Square Road (Tree Animation)" (https://sketchfab.com/3d-models/square-road-tree-animation-3339a26ccad54cf2b23f75b7eeb9afa5) by RonK.studio (https://sketchfab.com/RonK.studio) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

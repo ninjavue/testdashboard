@@ -1,0 +1,11 @@
+Model Information:
+* title:	Oliy Majlis Binosi.
+* source:	https://sketchfab.com/3d-models/oliy-majlis-binosi-8b363859698c4ff99629506d3cff7289
+* author:	nuraliblender (https://sketchfab.com/nuraliblender)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Oliy Majlis Binosi." (https://sketchfab.com/3d-models/oliy-majlis-binosi-8b363859698c4ff99629506d3cff7289) by nuraliblender (https://sketchfab.com/nuraliblender) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

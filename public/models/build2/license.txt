@@ -1,0 +1,11 @@
+Model Information:
+* title:	Типовой дом КОПЭ, угловой блок
+* source:	https://sketchfab.com/3d-models/0e23506d3e574ae5aa1b61542e81f7eb
+* author:	heu3becteh (https://sketchfab.com/heu3becteh)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Типовой дом КОПЭ, угловой блок" (https://sketchfab.com/3d-models/0e23506d3e574ae5aa1b61542e81f7eb) by heu3becteh (https://sketchfab.com/heu3becteh) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

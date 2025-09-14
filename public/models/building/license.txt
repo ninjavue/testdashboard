@@ -1,0 +1,11 @@
+Model Information:
+* title:	Headquarters building, office building
+* source:	https://sketchfab.com/3d-models/headquarters-building-office-building-0f1e967a360347f2a9e4849c3e592211
+* author:	Metazeon (https://sketchfab.com/Metazeon)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Headquarters building, office building" (https://sketchfab.com/3d-models/headquarters-building-office-building-0f1e967a360347f2a9e4849c3e592211) by Metazeon (https://sketchfab.com/Metazeon) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

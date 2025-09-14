@@ -1,0 +1,11 @@
+Model Information:
+* title:	Ferris Wheel
+* source:	https://sketchfab.com/3d-models/ferris-wheel-781d6c1e3327489487bfba83ba53a82b
+* author:	3thAN03 (https://sketchfab.com/3thAN03)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Ferris Wheel" (https://sketchfab.com/3d-models/ferris-wheel-781d6c1e3327489487bfba83ba53a82b) by 3thAN03 (https://sketchfab.com/3thAN03) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

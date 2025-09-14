@@ -1,0 +1,11 @@
+Model Information:
+* title:	children attractions_obj
+* source:	https://sketchfab.com/3d-models/children-attractions-obj-29b9e2fc83b04286aec6d93192b0ea2d
+* author:	ashu.patel18 (https://sketchfab.com/ashu.patel18)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "children attractions_obj" (https://sketchfab.com/3d-models/children-attractions-obj-29b9e2fc83b04286aec6d93192b0ea2d) by ashu.patel18 (https://sketchfab.com/ashu.patel18) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

@@ -1,0 +1,11 @@
+Model Information:
+* title:	Fall Guys Banner
+* source:	https://sketchfab.com/3d-models/fall-guys-banner-13e75e8ef96d467fa6e094b1f6c72d12
+* author:	KDSpritzy (https://sketchfab.com/KDSpritzy)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Fall Guys Banner" (https://sketchfab.com/3d-models/fall-guys-banner-13e75e8ef96d467fa6e094b1f6c72d12) by KDSpritzy (https://sketchfab.com/KDSpritzy) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

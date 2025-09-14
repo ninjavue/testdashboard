@@ -1,0 +1,11 @@
+Model Information:
+* title:	Grass
+* source:	https://sketchfab.com/3d-models/grass-1c840565936a48b2b25e71e296064cf1
+* author:	panosgio (https://sketchfab.com/panosgio)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Grass" (https://sketchfab.com/3d-models/grass-1c840565936a48b2b25e71e296064cf1) by panosgio (https://sketchfab.com/panosgio) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

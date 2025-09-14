@@ -1,0 +1,11 @@
+Model Information:
+* title:	Residential house (my imagination)
+* source:	https://sketchfab.com/3d-models/residential-house-my-imagination-8cfc982b763a4f0abc8c2f4adac88f87
+* author:	S_F_Musashi (https://sketchfab.com/S_F_Musashi)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Residential house (my imagination)" (https://sketchfab.com/3d-models/residential-house-my-imagination-8cfc982b763a4f0abc8c2f4adac88f87) by S_F_Musashi (https://sketchfab.com/S_F_Musashi) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

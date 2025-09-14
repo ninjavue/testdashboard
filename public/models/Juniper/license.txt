@@ -1,0 +1,11 @@
+Model Information:
+* title:	Juniper
+* source:	https://sketchfab.com/3d-models/juniper-e74c7156984542c2a4cdf6ce8a0c8e96
+* author:	evolveduk (https://sketchfab.com/evolveduk)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Juniper" (https://sketchfab.com/3d-models/juniper-e74c7156984542c2a4cdf6ce8a0c8e96) by evolveduk (https://sketchfab.com/evolveduk) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
